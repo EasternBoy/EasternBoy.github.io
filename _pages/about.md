@@ -19,6 +19,12 @@ I am a Postdoctoral Researcher at the University of Central Florida in Orlando. 
     margin: 1.5rem 0 2.5rem;
   }
 
+  .news-list {
+    max-height: 300px;
+    overflow-y: auto;
+    padding-right: 0.5rem;
+  }
+
   .home-row {
     display: grid;
     grid-template-columns: 110px 1fr;
@@ -57,8 +63,19 @@ I am a Postdoctoral Researcher at the University of Central Florida in Orlando. 
     border-top: 1px solid #e6e6e6;
   }
 
-  .publication-row--text {
-    grid-template-columns: 1fr;
+  .home-list a.publication-row {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .publication-row:hover .publication-title,
+  .publication-row:focus-visible .publication-title {
+    text-decoration: underline;
+  }
+
+  .publication-row:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
   }
 
   .publication-thumb img {
@@ -109,7 +126,7 @@ I am a Postdoctoral Researcher at the University of Central Florida in Orlando. 
 </style>
 
 # News
-<div class="home-list">
+<div class="home-list news-list" role="region" aria-labelledby="news" tabindex="0">
   <div class="home-row">
     <div class="home-row__meta">Nov 2026</div>
     <div class="home-row__content">
@@ -188,63 +205,46 @@ I am a Postdoctoral Researcher at the University of Central Florida in Orlando. 
 &dagger; Equal contribution. See [Google Scholar](https://scholar.google.com/citations?user=Kn16dZAAAAAJ&hl=vi) for full list of publications.
 
 <div class="home-list">
-  <div class="publication-row publication-row--text">
-    <div>
-      <p class="publication-title"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=vi&amp;user=Kn16dZAAAAAJ&amp;sortby=pubdate&amp;citation_for_view=Kn16dZAAAAAJ:eflP2zaiRacC">Learning-enabled Acceleration of Scenario-based Model Predictive Control</a></p>
-      <p class="publication-meta">Trinh Tran, <b>Binh Nguyen</b>, Truong X. Nghiem</p>
-      <p class="publication-meta"><span class="publication-venue">arXiv preprint</span>, 2026 &middot; <a href="https://arxiv.org/abs/2607.12775">arXiv:2607.12775</a></p>
-    </div>
-  </div>
-  <div class="publication-row">
+  <a class="publication-row" href="{{ site.baseurl }}{% link _publications/2026_IROS_AD-MPCC.md %}" aria-labelledby="ad-mpcc">
     <div class="publication-thumb">
-      <img src="{{ '/images/paper_abstract/IROS2026.pdf' | relative_url }}" alt="Data-driven distributed voltage regulation in electrical distribution systems">
+      <img src="{{ '/images/paper_abstract/AD-MPCC-multiple.gif' | relative_url }}" alt="AD-MPCC: Adaptive Differentiable Model Predictive Contouring Control for Autonomous Racing">
     </div>
     <div>
-      <p class="publication-title">AD-MPCC: Adaptive Differentiable Model Predictive Contouring Control for Autonomous Racing</p>
+      <p class="publication-title" id="ad-mpcc">AD-MPCC: Adaptive Differentiable Model Predictive Contouring Control for Autonomous Racing</p>
       <p class="publication-meta">Nam T. Nguyen†, <b>Binh Nguyen</b>†, Ahmad Amine, Thanh Vo-Duy, Rahul Mangharam, and Truong X. Nghiem</p>
       <p class="publication-meta"><span class="publication-venue">International Conference on Intelligent Robots and Systems (IROS)</span>, 2026</p>
     </div>
-  </div>
-  <div class="publication-row">
-    <div class="publication-thumb">
-      <img src="{{ '/images/paper_abstract/OptEng.pdf' | relative_url }}" alt="Data-driven distributed voltage regulation in electrical distribution systems">
-    </div>
-    <div>
-      <p class="publication-title">Data-driven distributed voltage regulation in electrical distribution systems</p>
-      <p class="publication-meta">Hung Nguyen, <b>Binh Nguyen</b>, Hyo-Sung Ahn</p>
-      <p class="publication-meta"><span class="publication-venue">Optimization and Engineering</span>,  2026</p>
-    </div>
-  </div>
-  <div class="publication-row">
+  </a>
+  <a class="publication-row" href="{{ site.baseurl }}{% link _publications/2025_ACC_STP-IPP.md %}" aria-labelledby="stp-ipp">
     <div class="publication-thumb">
       <img src="{{ '/images/paper_abstract/ACC2025.gif' | relative_url }}" alt="Spatially temporally distributed informative path planning for multi-robot systems">
     </div>
     <div>
-      <p class="publication-title">Spatially temporally distributed informative path planning for multi-robot systems</p>
+      <p class="publication-title" id="stp-ipp">Spatially temporally distributed informative path planning for multi-robot systems</p>
       <p class="publication-meta"><b>Binh Nguyen</b>, Linh Nguyen, Truong X. Nghiem, Hung La, Jose Baca, Pablo Rangel, Miguel Cid Montoya, Thang Nguyen</p>
       <p class="publication-meta"><span class="publication-venue">2025 American Control Conference (ACC)</span>, 2025</p>
     </div>
-  </div>
-  <div class="publication-row">
+  </a>
+  <a class="publication-row" href="{{ site.baseurl }}{% link _publications/2025_TCNS_Obs-Ctrl-LTI-FHE.md %}" aria-labelledby="observer-control">
     <div class="publication-thumb">
       <img src="{{ '/images/paper_abstract/TCNS2025.pdf' | relative_url }}" alt="Observer-based control for linear continuous-time systems with fully homomorphic encryption">
     </div>
     <div>
-      <p class="publication-title">Observer-based control for linear continuous-time systems with fully homomorphic encryption</p>
+      <p class="publication-title" id="observer-control">Observer-based control for linear continuous-time systems with fully homomorphic encryption</p>
       <p class="publication-meta">Hung Nguyen, <b>Binh Nguyen</b>, Hyung-Gon Lee, Hyo-Sung Ahn</p>
       <p class="publication-meta"><span class="publication-venue">IEEE Transactions on Control of Network Systems</span>, 2025</p>
     </div>
-  </div>
-  <div class="publication-row">
+  </a>
+  <a class="publication-row" href="{{ site.baseurl }}{% link _publications/2024_RAL_IPP.md %}" aria-labelledby="ral-ipp">
     <div class="publication-thumb">
       <img src="{{ '/images/paper_abstract/RAL2024.gif' | relative_url }}" alt="Connectivity-preserving distributed informative path planning for mobile robot networks">
     </div>
     <div>
-      <p class="publication-title">Connectivity-preserving distributed informative path planning for mobile robot networks</p>
+      <p class="publication-title" id="ral-ipp">Connectivity-preserving distributed informative path planning for mobile robot networks</p>
       <p class="publication-meta"><b>Binh Nguyen</b>,  Truong X. Nghiem, Linh Nguyen, Hung M. La, Thang Nguyen</p>
       <p class="publication-meta"><span class="publication-venue">IEEE Robotics and Automation Letters</span>, 2024</p>
     </div>
-  </div>
+  </a>
 </div>
 
 
