@@ -154,7 +154,7 @@ I am a Postdoctoral Researcher at the University of Central Florida in Orlando. 
   <div class="home-row">
     <div class="home-row__meta">Jan 2026</div>
     <div class="home-row__content">
-      <p>Our paper <em>LEAP-O: Learning to Predict Dynamic Obstacles for Safe Trajectory Planning</em> is accepted in ACC 2026.</p>
+      <p>Our paper <a href="{{ site.baseurl }}{% link _publications/2026_ACC_LEAP-O.md %}"><em>LEAP-O: Learning to Predict Dynamic Obstacles for Safe Trajectory Planning</em></a> was accepted at ACC 2026.</p>
     </div>
   </div>
   <div class="home-row">
@@ -213,6 +213,16 @@ I am a Postdoctoral Researcher at the University of Central Florida in Orlando. 
       <p class="publication-title" id="ad-mpcc">AD-MPCC: Adaptive Differentiable Model Predictive Contouring Control for Autonomous Racing</p>
       <p class="publication-meta">Nam T. Nguyen†, <b>Binh Nguyen</b>†, Ahmad Amine, Thanh Vo-Duy, Rahul Mangharam, and Truong X. Nghiem</p>
       <p class="publication-meta"><span class="publication-venue">International Conference on Intelligent Robots and Systems (IROS)</span>, 2026</p>
+    </div>
+  </a>
+  <a class="publication-row" href="{{ site.baseurl }}{% link _publications/2026_ACC_LEAP-O.md %}" aria-labelledby="leap-o">
+    <div class="publication-thumb">
+      <img src="{{ '/images/paper_abstract/LEAP-O-multiple.gif' | relative_url }}" alt="A robot steers around two moving obstacles" style="object-fit: contain" loading="lazy">
+    </div>
+    <div>
+      <p class="publication-title" id="leap-o">LEAP-O: Learning to Predict Dynamic Obstacles for Safe Trajectory Planning</p>
+      <p class="publication-meta"><b>Binh Nguyen</b>, Truong X. Nghiem, Linh Nguyen, Hung M. La, and Thang Nguyen</p>
+      <p class="publication-meta"><span class="publication-venue">American Control Conference (ACC)</span>, 2026</p>
     </div>
   </a>
   <a class="publication-row" href="{{ site.baseurl }}{% link _publications/2025_ACC_STP-IPP.md %}" aria-labelledby="stp-ipp">
